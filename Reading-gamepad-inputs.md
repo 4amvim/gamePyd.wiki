@@ -1,7 +1,7 @@
 # Overview
-Reading capabilities are provided by the [`rController`](https://github.com/PCplays/gamePyd/blob/c50288173c49580befec0b7c80fb7f8301b32ff7/gamepyd/readPad.py#L55) class in in [readPad.py](https://github.com/PCplays/gamePyd/blob/master/gamepyd/readPad.py). It's initialization is as simple as choosing port number of the gamepad you want to observe.
+Reading capabilities are provided by the [`rController`](https://github.com/PCplays/gamePyd/blob/c50288173c49580befec0b7c80fb7f8301b32ff7/gamepyd/readPad.py#L55) class in in [readPad.py](https://github.com/PCplays/gamePyd/blob/master/gamepyd/readPad.py). It's initialization is as simple as choosing port number of the gamepad you want to observe. By default, it'll read controller 1
 ```
-player1Controller=rController(1) #Supported ports are 1,2,3,4
+player1Controller=rController() #Supported ports are 1,2,3,4
 ```
 ## Basic capability
 The [`read`](https://github.com/PCplays/gamePyd/blob/c50288173c49580befec0b7c80fb7f8301b32ff7/gamepyd/readPad.py#L84) property provides a simple way to read the instantaneous state of the corresponding gamepad as a dictionary. The dictionary's key's refer to different inputs on the controller. The values buttons and D-pad are stored as Boolean. Each analog stick has one value for its x-axis, and one for y-axis, both being between `32767` and `-32767`. The triggers' values are stored as an unsigned 8-bit integer, i.e. lie between `0` and `255`.
