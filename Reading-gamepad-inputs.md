@@ -19,4 +19,4 @@ As one generally wants to capture a sequence of inputs, we have the [`prettyRead
 ```
 player1Controller.prettyRead(duration=5, rate=float(1 / 120), type="df", file="") #These are the default values
 ```
-    
+Note that once invoked, there's no pause before the capture starts, so you'll ideally want to switch to the game immediately. 
