@@ -17,6 +17,6 @@ shall have a result like:
 ## Convenience methods
 As one generally wants to capture a sequence of inputs, we have the [`prettyRead`](https://github.com/PCplays/gamePyd/blob/c50288173c49580befec0b7c80fb7f8301b32ff7/gamepyd/readPad.py#L100) function for this very purpose. Its arguments are: `duration` to record for in seconds, `rate` at which to poll per second and optionally, a filename, `file` to save dataframe into. Finally, it returns a dataframe with gamepad-state dictionaries as rows, with the addition of: time in nanoseconds, time difference between consequent reads in milliseconds and error from the requested rate.
 ```
-player1Controller.prettyRead(duration=5, rate=float(1 / 120), type="df", file="") #These are in fact the default values
+player1Controller.prettyRead(duration=5, rate=float(1 / 120), type="df", file="") #These are the default values
 ```
     
