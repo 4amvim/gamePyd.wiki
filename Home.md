@@ -1,6 +1,6 @@
 # Welcome to the gamePyd wiki!
 
-Hello, do you wanna mess around with games with your pet snake ?? You came to the right store then!!
+Hello, do you wanna mess around with games with your pet snake ?? You came to the right page then!!
 
 # Documentation
 
