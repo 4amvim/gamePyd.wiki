@@ -1,0 +1,3 @@
+- [Reading](https://github.com/abstractzen/gamePyd/wiki#reading-inputs)
+- [Emulating](https://github.com/abstractzen/gamePyd/wiki#emulating-gamepads)
+- [Misc](https://github.com/abstractzen/gamePyd/wiki#philosophy)
