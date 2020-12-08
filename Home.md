@@ -39,7 +39,7 @@ _TODO: Also, the type is there as a placeholder for now, the intention is to add
 
 ## Emulating gamepad(s)
 
-##Philosophy
+## Philosophy
 
 
 
