@@ -35,7 +35,7 @@ The [`read`](https://github.com/PCplays/gamePyd/blob/c50288173c49580befec0b7c80f
 se}
 ```
 
-_ - [ ] TODO: Also, the type is there as a placeholder for now, the intention is to add support for saving and/or returning different formats. Namely pytorch and tensorflow types._
+_ - [] TODO: Also, the type is there as a placeholder for now, the intention is to add support for saving and/or returning different formats. Namely pytorch and tensorflow types._
 
 ## Emulating gamepad(s)
 
